@@ -1,0 +1,41 @@
+{
+ "allow_roles": [
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-05 23:16:21.974164",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://frappe.io/framework",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-06 15:30:21.548515",
+ "modified_by": "Administrator",
+ "module": "Omnexa N8N Bridge",
+ "name": "ERPGENEX \u2014 N8N Bridge",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "ERPGENEX-WS-n8n_bridge-01-n8n_event_subscription"
+  },
+  {
+   "step": "ERPGENEX-WS-n8n_bridge-02-n8n_sync_log"
+  },
+  {
+   "step": "ERPGENEX-WS-n8n_bridge-03-n8n_workflow"
+  },
+  {
+   "step": "ERPGENEX-WS-n8n_bridge-04-page-nb_executive_dashboard"
+  },
+  {
+   "step": "ERPGENEX-WS-n8n_bridge-home"
+  }
+ ],
+ "subtitle": "Guided setup for this workspace.",
+ "success_message": "You are ready to work in N8N Bridge.",
+ "title": "N8N Bridge"
+}
