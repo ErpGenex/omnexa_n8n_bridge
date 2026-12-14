@@ -1,0 +1,101 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 N8N Bridge\", \"col\": 12}}, {\"id\": \"n8n-bridge-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>N8N Bridge</b></span>\", \"col\": 12}}, {\"id\": \"n8n-bridge-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"n8n-bridge-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Event Subscription\", \"col\": 4}}, {\"id\": \"n8n-bridge-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Sync Log\", \"col\": 4}}, {\"id\": \"n8n-bridge-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Workflow\", \"col\": 4}}, {\"id\": \"n8n-bridge-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Executive Dashboard\", \"col\": 4}}, {\"id\": \"n8n-bridge-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"n8n-bridge-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Event Subscription Register\", \"col\": 4}}, {\"id\": \"n8n-bridge-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Sync Log Register\", \"col\": 4}}, {\"id\": \"n8n-bridge-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"N8N Workflow Register\", \"col\": 4}}, {\"id\": \"n8n-bridge-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"n8n-bridge-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"N8N Event Subscription\", \"col\": 4}}, {\"id\": \"n8n-bridge-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"N8N Sync Log\", \"col\": 4}}, {\"id\": \"n8n-bridge-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"N8N Workflow\", \"col\": 4}}, {\"id\": \"n8n-bridge-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
+ "creation": "2026-12-05 22:42:21.471039",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "integration",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "N8N Bridge",
+ "links": [],
+ "modified": "2026-12-14 08:12:44.915493",
+ "modified_by": "Administrator",
+ "module": "Omnexa N8N Bridge",
+ "name": "N8N Bridge",
+ "number_cards": [
+  {
+   "label": "N8N Event Subscription",
+   "number_card_name": "N8N Event Subscription"
+  },
+  {
+   "label": "N8N Sync Log",
+   "number_card_name": "N8N Sync Log"
+  },
+  {
+   "label": "N8N Workflow",
+   "number_card_name": "N8N Workflow"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "Settings",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 53.0,
+ "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "N8N Event Subscription",
+   "link_to": "N8N Event Subscription",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "N8N Sync Log",
+   "link_to": "N8N Sync Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "N8N Workflow",
+   "link_to": "N8N Workflow",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "icon": "es-line-filetype",
+   "label": "Executive Dashboard",
+   "link_to": "nb-executive-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "N8N Event Subscription Register",
+   "link_to": "N8N Event Subscription Register",
+   "report_ref_doctype": "N8N Event Subscription",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "N8N Sync Log Register",
+   "link_to": "N8N Sync Log Register",
+   "report_ref_doctype": "N8N Sync Log",
+   "type": "Report"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "N8N Workflow Register",
+   "link_to": "N8N Workflow Register",
+   "report_ref_doctype": "N8N Workflow",
+   "type": "Report"
+  }
+ ],
+ "title": "N8N Bridge"
+}
